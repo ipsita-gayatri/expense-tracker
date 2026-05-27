@@ -63,6 +63,10 @@ Open <http://localhost:5001> in your browser.
 pytest
 ```
 
+## UI Status
+
+> **Note:** The current UI is actively being redesigned. Layouts, styles, and component structure are subject to change.
+
 ## Roadmap
 
 - [ ] Step 1 — Database setup (`get_db`, `init_db`, `seed_db`)
